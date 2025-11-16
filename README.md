@@ -170,3 +170,5 @@ sorted() — сортировка по X
 collect() → Polyline
 
 ================================================================================================
+<img width="666" height="598" alt="image" src="https://github.com/user-attachments/assets/0ceb3219-0089-422a-a936-556b81a60b9e" />
+<img width="530" height="342" alt="image" src="https://github.com/user-attachments/assets/b09b7256-9809-4fd4-b87c-1c0aa5cdb101" />
